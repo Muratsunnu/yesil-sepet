@@ -1,0 +1,49 @@
+@use 'degiskenler' as *;
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    line-height: 1.5;
+    background-color: $arka-plan-renk;
+    color: $yazi-renk;
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    max-width: $container-genislik;
+    margin: 0 auto;
+    padding-right: $bosluk-m;
+    padding-left: $bosluk-m;
+}
+
+.ana {
+    display: flex;
+    align-items: flex-start;
+    gap: $bosluk-l;
+    padding-top: $bosluk-xl;
+    padding-bottom: $bosluk-xl;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: $bosluk-xs;
+    padding: $bosluk-m;
+    background-color: $beyaz;
+    border-radius: $radius-m;
+    width: 240px;
+    flex-shrink: 0;
+}
+
+.icerik{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: $bosluk-l;
+    
+}

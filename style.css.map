@@ -1,1 +1,1 @@
-{"version":3,"sourceRoot":"","sources":[],"names":[],"mappings":"","file":"style.css"}
+{"version":3,"sourceRoot":"","sources":["style.scss","_degiskenler.scss"],"names":[],"mappings":"AAEA;AAAA;AAAA;EAGI;;;AAGJ;EACI;EACA;EACA,kBCNY;EDOZ,OCVO;EDWP;;;AAGJ;EACI,WCCiB;EDAjB;EACA,eCRM;EDSN,cCTM;;;ADYV;EACI;EACA;EACA,KCdM;EDeN,aCdO;EDeP,gBCfO;;;ADkBX;EACI;EACA;EACA,KCzBO;ED0BP,SCxBM;EDyBN,kBChCG;EDiCH,eCrBM;EDsBN;EACA;;;AAGJ;EACI;EACA;EACA;EACA,KClCM","file":"style.css"}
