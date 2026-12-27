@@ -57,6 +57,49 @@ body {
 }
 .ust .arama {
   flex: 1;
+  display: flex;
+  gap: 8px;
+}
+.ust .arama__kutu {
+  border: none;
+  flex: 1;
+  font-size: 15px;
+  font-weight: 400;
+  height: 44px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  font-family: inherit;
+}
+.ust .arama__kutu::placeholder {
+  color: #5C6B62;
+}
+.ust .arama__buton {
+  border: none;
+  cursor: pointer;
+  height: 44px;
+  padding-right: 24px;
+  padding-left: 24px;
+  background-color: #031B0A;
+  color: #FFFFFF;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+}
+.ust__giris {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  background-color: #FFFFFF;
+  height: 44px;
+  padding-right: 16px;
+  padding-left: 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #00804D;
 }
 .ust__adres p {
   margin: 0;
@@ -66,6 +109,26 @@ body {
   text-decoration: none;
   font-size: 24px;
   font-weight: 700;
+}
+.ust__adres-etiket {
+  font-size: 12px;
+  font-weight: 400;
+  color: #FFFFFF;
+  opacity: 0.8;
+}
+.ust__adres-yer {
+  font-size: 14px;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.gizli {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /*# sourceMappingURL=style.css.map */

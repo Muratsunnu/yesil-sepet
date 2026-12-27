@@ -61,7 +61,57 @@ body {
 
     .arama {
         flex: 1;
+        display: flex;
+        gap: $bosluk-s;
+
+        &__kutu {
+            border: none;
+            flex: 1;
+            font-size: 15px;
+            font-weight: 400;
+            height: 44px;
+            padding-left: $bosluk-m;
+            padding-right: $bosluk-m;
+            border-radius: $radius-s;
+            background-color: $beyaz;
+            font-family: inherit;
+
+            &::placeholder {
+                color: $yazi-renk-soluk;
+            }
+
+        }
+
+        &__buton {
+            border: none;
+            cursor: pointer;
+            height: 44px;
+            padding-right: $bosluk-l;
+            padding-left: $bosluk-l;
+            background-color: $yazi-renk;
+            color: $beyaz;
+            border-radius: $radius-s;
+            font-size: 15px;
+            font-weight: 600;
+            font-family: inherit;
+        }
     }
+
+    &__giris {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        background-color: $beyaz;
+        height: 44px;
+        padding-right: $bosluk-m;
+        padding-left: $bosluk-m;
+        border-radius: $radius-s;
+        font-size: 15px;
+        font-weight: 600;
+        color: $ana-renk;
+    }
+
+
 
     &__adres p {
         margin: 0;
@@ -73,4 +123,26 @@ body {
         font-size: 24px;
         font-weight: 700;
     }
+
+    &__adres-etiket {
+        font-size: 12px;
+        font-weight: 400;
+        color: $beyaz;
+        opacity: 0.8;
+    }
+
+    &__adres-yer {
+        font-size: 14px;
+        color: $beyaz;
+        font-weight: 600;
+    }
+}
+
+.gizli {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
 }
