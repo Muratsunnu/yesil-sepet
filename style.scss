@@ -38,6 +38,12 @@ body {
     border-radius: $radius-m;
     width: 240px;
     flex-shrink: 0;
+
+    &__baslik{
+        font-size: 16px;
+        font-weight: 700;
+        margin: 0;
+    }
 }
 
 .icerik {
@@ -145,4 +151,31 @@ body {
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+}
+
+.kategori{
+    list-style:none;
+    padding: 0;
+    margin: 0;
+    &__link{
+        text-decoration: none;
+        display: block;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-right: $bosluk-m;
+        padding-left: $bosluk-m;
+        color: $yazi-renk;
+        border-radius: $radius-s;
+        font-size: 15px;
+        transition: background-color 0.2s;
+        &:hover{
+            background-color: $acik-yesil-renk;
+        }
+
+        &--secili{
+            background-color: $acik-yesil-renk;
+            color: $ana-renk;
+            font-weight: 600;
+        }
+    }
 }

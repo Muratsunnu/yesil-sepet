@@ -37,6 +37,11 @@ body {
   width: 240px;
   flex-shrink: 0;
 }
+.sidebar__baslik {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
 
 .icerik {
   display: flex;
@@ -129,6 +134,32 @@ body {
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+.kategori {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.kategori__link {
+  text-decoration: none;
+  display: block;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 16px;
+  padding-left: 16px;
+  color: #031B0A;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: background-color 0.2s;
+}
+.kategori__link:hover {
+  background-color: #E1F0E8;
+}
+.kategori__link--secili {
+  background-color: #E1F0E8;
+  color: #00804D;
+  font-weight: 600;
 }
 
 /*# sourceMappingURL=style.css.map */
