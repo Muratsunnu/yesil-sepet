@@ -27,6 +27,11 @@ body {
     gap: $bosluk-l;
     padding-top: $bosluk-xl;
     padding-bottom: $bosluk-xl;
+
+    @media (max-width:768px){
+        flex-direction: column;
+        align-items: stretch;
+    }
 }
 
 .sidebar {
@@ -43,6 +48,10 @@ body {
         font-size: 16px;
         font-weight: 700;
         margin: 0;
+    }
+
+    @media(max-width: 768px){
+        width: auto;
     }
 }
 
@@ -63,6 +72,11 @@ body {
         display: flex;
         gap: $bosluk-l;
         align-items: center;
+
+        @media (max-width:768px){
+            flex-wrap: wrap;
+            gap: $bosluk-m;
+        }
     }
 
     .arama {
@@ -101,6 +115,11 @@ body {
             font-weight: 600;
             font-family: inherit;
         }
+
+        @media(max-width:768px){
+            flex-basis: 100%;
+            order: 1;
+        }
     }
 
     &__giris {
@@ -128,6 +147,10 @@ body {
         text-decoration: none;
         font-size: 24px;
         font-weight: 700;
+        
+        @media (max-width:768px){
+            font-size: 20px;
+        }
     }
 
     &__adres-etiket {
@@ -141,6 +164,12 @@ body {
         font-size: 14px;
         color: $beyaz;
         font-weight: 600;
+    }
+
+    &__adres{
+        @media(max-width:768px){
+            margin-right: auto;
+        }
     }
 }
 
@@ -177,6 +206,13 @@ body {
             color: $ana-renk;
             font-weight: 600;
         }
+        white-space: nowrap;
+    }
+    @media (max-width:768px){
+        display: flex;
+        gap: $bosluk-s;
+        overflow-x: auto;
+        
     }
 }
 
@@ -213,6 +249,10 @@ body {
         display: grid;
         grid-template-columns: repeat(4,1fr);
         gap: $bosluk-m;
+
+        @media (max-width: 768px){
+            grid-template-columns: repeat(2,1fr);
+        }
     }
 }
 .urun-karti{
