@@ -1,0 +1,19 @@
+style.scss
+  h_c5b9928cf00108 30-34,52-55,75-79,118-121,150-153,168-171,209,211-215,252-255
+  h_c5b9928cf00108 122,172-173,210
+style.css
+  h_c5b9928cf00108 29-34,51-55,74-79,113-118,141-145,157-161,197-206,239-243
+style.css.map
+  h_c5b9928cf00108 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3a19e529d222ef809055e3b7f6f54f3c257885cd",
+  "prompts": {},
+  "humans": {
+    "h_c5b9928cf00108": {
+      "author": "murat sunnu <muratsunnu.dev@gmail.com>"
+    }
+  }
+}
