@@ -276,3 +276,26 @@ body {
         
     }
 }
+.alt{
+    padding-top: $bosluk-l;
+    padding-bottom: $bosluk-l;
+    background-color: $yazi-renk;
+    color: $beyaz;
+    
+    .container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__telif{
+        font-size: 14px;
+        margin: 0;
+    }
+
+    &__semtler{
+        font-size: 14px;
+        margin: 0;
+        opacity: 0.8;
+    } 
+}
