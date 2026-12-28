@@ -183,4 +183,71 @@ body {
   font-weight: 400;
 }
 
+.urunler__baslik {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+.urunler__izgara {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.urun-karti {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid #DCE6E0;
+}
+.urun-karti__gorsel {
+  display: flex;
+  align-items: center;
+  background-color: #E1F0E8;
+  border-radius: 8px;
+  height: 140px;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: #5C6B62;
+}
+.urun-karti__ad {
+  font-size: 16px;
+  font-weight: 600;
+  color: #031B0A;
+  margin: 0;
+}
+.urun-karti__birim {
+  font-size: 13px;
+  margin: 0;
+  color: #5C6B62;
+}
+.urun-karti__alt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.urun-karti__fiyat {
+  font-size: 18px;
+  font-weight: 700;
+  color: #00804D;
+}
+.urun-karti__buton {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  padding-right: 16px;
+  padding-left: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-radius: 8px;
+  background-color: #00804D;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
 /*# sourceMappingURL=style.css.map */

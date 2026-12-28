@@ -202,3 +202,77 @@ body {
         font-weight: 400;
     }
 }
+
+.urunler{
+    &__baslik{
+        margin: 0;
+        font-size: 22px;
+        font-weight: 700;
+    }
+    &__izgara{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: $bosluk-m;
+    }
+}
+.urun-karti{
+    display: flex;
+    flex-direction: column;
+    gap: $bosluk-s;
+    padding: $bosluk-m;
+    background-color: $beyaz;
+    border-radius: $radius-m;
+    border: 1px solid $kenarlik-renk;
+    
+    &__gorsel{
+        display: flex;
+        align-items: center;
+        background-color: $acik-yesil-renk;
+        border-radius: $radius-s;
+        height: 140px;
+        justify-content: center;
+        font-size: 12px;
+        font-weight: 500;
+        color: $yazi-renk-soluk;
+    }
+
+    &__ad{
+        font-size: 16px;
+        font-weight: 600;
+        color: $yazi-renk;
+        margin: 0;
+    }
+    &__birim{
+        font-size: 13px;
+        margin: 0;
+        color: $yazi-renk-soluk;
+    }
+    &__alt{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    &__fiyat{
+        font-size: 18px;
+        font-weight: 700;
+        color: $ana-renk;
+    }
+    &__buton{
+        border: none;
+        cursor: pointer;
+        font-family: inherit;
+        padding-right: $bosluk-m;
+        padding-left: $bosluk-m;
+        padding-top: $bosluk-s;
+        padding-bottom: $bosluk-s;
+        border-radius: $radius-s;
+        background-color: $ana-renk;
+
+        font-size: 14px;
+        font-weight: 600;
+        color: $beyaz;
+
+
+        
+    }
+}
