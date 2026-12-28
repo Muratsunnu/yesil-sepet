@@ -1,0 +1,20 @@
+index.html
+  h_c5b9928cf00108 44-49
+style.scss
+  h_c5b9928cf00108 181-203
+style.css
+  h_c5b9928cf00108 165-185
+style.css.map
+  h_c5b9928cf00108 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4a669cafb1d8b3c308b695e8b20e61322ee7fe29",
+  "prompts": {},
+  "humans": {
+    "h_c5b9928cf00108": {
+      "author": "murat sunnu <muratsunnu.dev@gmail.com>"
+    }
+  }
+}
