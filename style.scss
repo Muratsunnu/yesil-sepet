@@ -179,3 +179,26 @@ body {
         }
     }
 }
+
+.kampanya{
+    display: flex;
+    flex-direction: column;
+    padding: $bosluk-xl;
+    background-color: $ana-renk;
+    border-radius: $radius-m;
+    gap: $bosluk-s;
+
+    &__baslik{
+        margin: 0;
+        color: $beyaz;
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    &__metin{
+        margin: 0;
+        color: $beyaz;
+        font-size: 16px;
+        font-weight: 400;
+    }
+}

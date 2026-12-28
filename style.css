@@ -162,4 +162,25 @@ body {
   font-weight: 600;
 }
 
+.kampanya {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  background-color: #00804D;
+  border-radius: 12px;
+  gap: 8px;
+}
+.kampanya__baslik {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 28px;
+  font-weight: 700;
+}
+.kampanya__metin {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 400;
+}
+
 /*# sourceMappingURL=style.css.map */
