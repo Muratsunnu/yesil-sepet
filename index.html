@@ -9,125 +9,125 @@
 </head>
 
 <body>
-    <header class="ust">
+    <nav class="header">
         <div class="container">
-            <a href="#" class="ust__logo">Yeşil Sepet</a>
-            <div class="ust__adres">
-                <p class="ust__adres-etiket">Teslimat Adresi</p>
-                <p class="ust__adres-yer">Meram Konya</p>
+            <a href="#" class="header__logo">Yeşil Sepet</a>
+            <div class="header__address">
+                <p class="header__address-label">Teslimat Adresi</p>
+                <p class="header__address-value">Meram Konya</p>
             </div>
-            <form class="arama">
-                <label for="arama-kutusu" class="gizli">Ürün ara</label>
-                <input type="search" id="arama-kutusu" placeholder="Ürün ara" class="arama__kutu">
-                <button type="submit" class="arama__buton">Ara</button>
+            <form class="search">
+                <label for="search-input" class="visually-hidden">Ürün ara</label>
+                <input type="search" id="search-input" placeholder="Ürün ara" class="search__input">
+                <button type="submit" class="search__button">Ara</button>
             </form>
-            <a href="#" class="ust__giris">Giriş Yap</a>
+            <a href="#" class="header__login">Giriş Yap</a>
         </div>
 
-    </header>
-    <main class="container ana">
+    </nav>
+    <main class="container main">
         <aside class="sidebar">
-            <h2 class="sidebar__baslik">Kategoriler</h2>
-            <ul class="kategori">
+            <h2 class="sidebar__title">Kategoriler</h2>
+            <ul class="category">
                 <li>
-                    <a href="#" class="kategori__link kategori__link--secili">Meyve &amp; Sebze</a>
+                    <a href="#" class="category__link category__link--active">Meyve &amp; Sebze</a>
                 </li>
-                <li><a href="#" class="kategori__link">Süt &amp; Kahvaltılık</a></li>
-                <li><a href="#" class="kategori__link">Fırından</a></li>
-                <li><a href="#" class="kategori__link">Atıştırmalık</a></li>
-                <li><a href="#" class="kategori__link">İçecek</a></li>
-                <li><a href="#" class="kategori__link">Temizlik</a></li>
-                <li><a href="#" class="kategori__link">Kişisel Bakım</a></li>
+                <li><a href="#" class="category__link">Süt &amp; Kahvaltılık</a></li>
+                <li><a href="#" class="category__link">Fırından</a></li>
+                <li><a href="#" class="category__link">Atıştırmalık</a></li>
+                <li><a href="#" class="category__link">İçecek</a></li>
+                <li><a href="#" class="category__link">Temizlik</a></li>
+                <li><a href="#" class="category__link">Kişisel Bakım</a></li>
 
             </ul>
         </aside>
-        <section class="icerik">
-            <div class="kampanya">
-                <h2 class="kampanya__baslik">İlk siparişinde teslimat ücretsiz</h2>
-                <p class="kampanya__metin">Konya'nın her semtine 20 dakikada kapında</p>
+        <section class="content">
+            <div class="campaign">
+                <h2 class="campaign__title">İlk siparişinde teslimat ücretsiz</h2>
+                <p class="campaign__text">Konya'nın her semtine 20 dakikada kapında</p>
             </div>
-            <h2 class="urunler__baslik">Popüler Ürünler</h2>
-            <div class="urunler__izgara">
-                <article class="urun-karti">
-                    <div class="urun-karti__gorsel">Ürün Görseli</div>
-                    <h3 class="urun-karti__ad">Domates</h3>
-                    <p class="urun-karti__birim">1 kg</p>
-                    <div class="urun-karti__alt">
-                        <span class="urun-karti__fiyat">₺34,90</span>
-                        <button type="button" class="urun-karti__buton">Ekle</button>
+            <h2 class="products__title">Popüler Ürünler</h2>
+            <div class="products__grid">
+                <article class="product-card">
+                    <div class="product-card__image">Ürün Görseli</div>
+                    <h3 class="product-card__name">Domates</h3>
+                    <p class="product-card__unit">1 kg</p>
+                    <div class="product-card__footer">
+                        <span class="product-card__price">₺34,90</span>
+                        <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </article>
-                <article class="urun-karti">
-                    <div class="urun-karti__gorsel">Ürün Görseli</div>
-                    <h3 class="urun-karti__ad">Salatalık</h3>
-                    <p class="urun-karti__birim">1 kg</p>
-                    <div class="urun-karti__alt">
-                        <span class="urun-karti__fiyat">₺29,90</span>
-                        <button type="button" class="urun-karti__buton">Ekle</button>
+                <article class="product-card">
+                    <div class="product-card__image">Ürün Görseli</div>
+                    <h3 class="product-card__name">Salatalık</h3>
+                    <p class="product-card__unit">1 kg</p>
+                    <div class="product-card__footer">
+                        <span class="product-card__price">₺29,90</span>
+                        <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </article>
-                <article class="urun-karti">
-                    <div class="urun-karti__gorsel">Ürün Görseli</div>
-                    <h3 class="urun-karti__ad">Muz</h3>
-                    <p class="urun-karti__birim">1 kg</p>
-                    <div class="urun-karti__alt">
-                        <span class="urun-karti__fiyat">₺54,90</span>
-                        <button type="button" class="urun-karti__buton">Ekle</button>
+                <article class="product-card">
+                    <div class="product-card__image">Ürün Görseli</div>
+                    <h3 class="product-card__name">Muz</h3>
+                    <p class="product-card__unit">1 kg</p>
+                    <div class="product-card__footer">
+                        <span class="product-card__price">₺54,90</span>
+                        <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </article>
-                <article class="urun-karti">
-                    <div class="urun-karti__gorsel">Ürün Görseli</div>
-                    <h3 class="urun-karti__ad">Elma</h3>
-                    <p class="urun-karti__birim">1 kg</p>
-                    <div class="urun-karti__alt">
-                        <span class="urun-karti__fiyat">₺39,90</span>
-                        <button type="button" class="urun-karti__buton">Ekle</button>
+                <article class="product-card">
+                    <div class="product-card__image">Ürün Görseli</div>
+                    <h3 class="product-card__name">Elma</h3>
+                    <p class="product-card__unit">1 kg</p>
+                    <div class="product-card__footer">
+                        <span class="product-card__price">₺39,90</span>
+                        <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </article>
-                <article class="urun-karti">
-                    <div class="urun-karti__gorsel">Ürün Görseli</div>
-                    <h3 class="urun-karti__ad">Süt</h3>
-                    <p class="urun-karti__birim">1l</p>
-                    <div class="urun-karti__alt">
-                        <span class="urun-karti__fiyat">₺32,50</span>
-                        <button type="button" class="urun-karti__buton">Ekle</button>
+                <article class="product-card">
+                    <div class="product-card__image">Ürün Görseli</div>
+                    <h3 class="product-card__name">Süt</h3>
+                    <p class="product-card__unit">1l</p>
+                    <div class="product-card__footer">
+                        <span class="product-card__price">₺32,50</span>
+                        <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </article>
-                <article class="urun-karti">
-                    <div class="urun-karti__gorsel">Ürün Görseli</div>
-                    <h3 class="urun-karti__ad">Yumurta</h3>
-                    <p class="urun-karti__birim">30lu</p>
-                    <div class="urun-karti__alt">
-                        <span class="urun-karti__fiyat">₺64,90</span>
-                        <button type="button" class="urun-karti__buton">Ekle</button>
+                <article class="product-card">
+                    <div class="product-card__image">Ürün Görseli</div>
+                    <h3 class="product-card__name">Yumurta</h3>
+                    <p class="product-card__unit">30lu</p>
+                    <div class="product-card__footer">
+                        <span class="product-card__price">₺64,90</span>
+                        <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </article>
-                <article class="urun-karti">
-                    <div class="urun-karti__gorsel">Ürün Görseli</div>
-                    <h3 class="urun-karti__ad">Ekmek</h3>
-                    <p class="urun-karti__birim">1 adet</p>
-                    <div class="urun-karti__alt">
-                        <span class="urun-karti__fiyat">₺15,00</span>
-                        <button type="button" class="urun-karti__buton">Ekle</button>
+                <article class="product-card">
+                    <div class="product-card__image">Ürün Görseli</div>
+                    <h3 class="product-card__name">Ekmek</h3>
+                    <p class="product-card__unit">1 adet</p>
+                    <div class="product-card__footer">
+                        <span class="product-card__price">₺15,00</span>
+                        <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </article>
-                <article class="urun-karti">
-                    <div class="urun-karti__gorsel">Ürün Görseli</div>
-                    <h3 class="urun-karti__ad">Beyaz Peynir</h3>
-                    <p class="urun-karti__birim">500 g</p>
-                    <div class="urun-karti__alt">
-                        <span class="urun-karti__fiyat">₺119,90</span>
-                        <button type="button" class="urun-karti__buton">Ekle</button>
+                <article class="product-card">
+                    <div class="product-card__image">Ürün Görseli</div>
+                    <h3 class="product-card__name">Beyaz Peynir</h3>
+                    <p class="product-card__unit">500 g</p>
+                    <div class="product-card__footer">
+                        <span class="product-card__price">₺119,90</span>
+                        <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </article>
                 
             </div>
         </section>
     </main>
-    <footer class="alt">
+    <footer class="footer">
         <div class="container">
-            <p class="alt__telif">&copy; 2026 Yeşil Sepet · Konya</p>
-            <p class="alt__semtler">Selçuklu · Meram · Karatay</p>
+            <p class="footer__copyright">&copy; 2026 Yeşil Sepet · Konya</p>
+            <p class="footer__districts">Selçuklu · Meram · Karatay</p>
         </div>
     </footer>
 </body>

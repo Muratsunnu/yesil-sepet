@@ -19,7 +19,7 @@ body {
   padding-left: 16px;
 }
 
-.ana {
+.main {
   display: flex;
   align-items: flex-start;
   gap: 24px;
@@ -27,7 +27,7 @@ body {
   padding-bottom: 32px;
 }
 @media (max-width: 768px) {
-  .ana {
+  .main {
     flex-direction: column;
     align-items: stretch;
   }
@@ -43,7 +43,7 @@ body {
   width: 240px;
   flex-shrink: 0;
 }
-.sidebar__baslik {
+.sidebar__title {
   font-size: 16px;
   font-weight: 700;
   margin: 0;
@@ -54,35 +54,35 @@ body {
   }
 }
 
-.icerik {
+.content {
   display: flex;
   flex: 1;
   flex-direction: column;
   gap: 24px;
 }
 
-.ust {
+.header {
   background-color: #00804D;
   padding-top: 16px;
   padding-bottom: 16px;
 }
-.ust .container {
+.header .container {
   display: flex;
   gap: 24px;
   align-items: center;
 }
 @media (max-width: 768px) {
-  .ust .container {
+  .header .container {
     flex-wrap: wrap;
     gap: 16px;
   }
 }
-.ust .arama {
+.header .search {
   flex: 1;
   display: flex;
   gap: 8px;
 }
-.ust .arama__kutu {
+.header .search__input {
   border: none;
   flex: 1;
   font-size: 15px;
@@ -94,10 +94,10 @@ body {
   background-color: #FFFFFF;
   font-family: inherit;
 }
-.ust .arama__kutu::placeholder {
+.header .search__input::placeholder {
   color: #5C6B62;
 }
-.ust .arama__buton {
+.header .search__button {
   border: none;
   cursor: pointer;
   height: 44px;
@@ -111,12 +111,12 @@ body {
   font-family: inherit;
 }
 @media (max-width: 768px) {
-  .ust .arama {
+  .header .search {
     flex-basis: 100%;
     order: 1;
   }
 }
-.ust__giris {
+.header__login {
   display: flex;
   align-items: center;
   text-decoration: none;
@@ -129,38 +129,38 @@ body {
   font-weight: 600;
   color: #00804D;
 }
-.ust__adres p {
+.header__address p {
   margin: 0;
 }
-.ust__logo {
+.header__logo {
   color: #FFFFFF;
   text-decoration: none;
   font-size: 24px;
   font-weight: 700;
 }
 @media (max-width: 768px) {
-  .ust__logo {
+  .header__logo {
     font-size: 20px;
   }
 }
-.ust__adres-etiket {
+.header__address-label {
   font-size: 12px;
   font-weight: 400;
   color: #FFFFFF;
   opacity: 0.8;
 }
-.ust__adres-yer {
+.header__address-value {
   font-size: 14px;
   color: #FFFFFF;
   font-weight: 600;
 }
 @media (max-width: 768px) {
-  .ust__adres {
+  .header__address {
     margin-right: auto;
   }
 }
 
-.gizli {
+.visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -169,12 +169,12 @@ body {
   white-space: nowrap;
 }
 
-.kategori {
+.category {
   list-style: none;
   padding: 0;
   margin: 0;
 }
-.kategori__link {
+.category__link {
   text-decoration: none;
   display: block;
   padding-top: 10px;
@@ -186,26 +186,26 @@ body {
   font-size: 15px;
   transition: background-color 0.2s;
 }
-.kategori__link:hover {
+.category__link:hover {
   background-color: #E1F0E8;
 }
-.kategori__link--secili {
+.category__link--active {
   background-color: #E1F0E8;
   color: #00804D;
   font-weight: 600;
 }
-.kategori__link {
+.category__link {
   white-space: nowrap;
 }
 @media (max-width: 768px) {
-  .kategori {
+  .category {
     display: flex;
     gap: 8px;
     overflow-x: auto;
   }
 }
 
-.kampanya {
+.campaign {
   display: flex;
   flex-direction: column;
   padding: 32px;
@@ -213,36 +213,36 @@ body {
   border-radius: 12px;
   gap: 8px;
 }
-.kampanya__baslik {
+.campaign__title {
   margin: 0;
   color: #FFFFFF;
   font-size: 28px;
   font-weight: 700;
 }
-.kampanya__metin {
+.campaign__text {
   margin: 0;
   color: #FFFFFF;
   font-size: 16px;
   font-weight: 400;
 }
 
-.urunler__baslik {
+.products__title {
   margin: 0;
   font-size: 22px;
   font-weight: 700;
 }
-.urunler__izgara {
+.products__grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 16px;
 }
 @media (max-width: 768px) {
-  .urunler__izgara {
+  .products__grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-.urun-karti {
+.product-card {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -251,7 +251,7 @@ body {
   border-radius: 12px;
   border: 1px solid #DCE6E0;
 }
-.urun-karti__gorsel {
+.product-card__image {
   display: flex;
   align-items: center;
   background-color: #E1F0E8;
@@ -262,28 +262,28 @@ body {
   font-weight: 500;
   color: #5C6B62;
 }
-.urun-karti__ad {
+.product-card__name {
   font-size: 16px;
   font-weight: 600;
   color: #031B0A;
   margin: 0;
 }
-.urun-karti__birim {
+.product-card__unit {
   font-size: 13px;
   margin: 0;
   color: #5C6B62;
 }
-.urun-karti__alt {
+.product-card__footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-.urun-karti__fiyat {
+.product-card__price {
   font-size: 18px;
   font-weight: 700;
   color: #00804D;
 }
-.urun-karti__buton {
+.product-card__button {
   border: none;
   cursor: pointer;
   font-family: inherit;
@@ -298,22 +298,22 @@ body {
   color: #FFFFFF;
 }
 
-.alt {
+.footer {
   padding-top: 24px;
   padding-bottom: 24px;
   background-color: #031B0A;
   color: #FFFFFF;
 }
-.alt .container {
+.footer .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-.alt__telif {
+.footer__copyright {
   font-size: 14px;
   margin: 0;
 }
-.alt__semtler {
+.footer__districts {
   font-size: 14px;
   margin: 0;
   opacity: 0.8;

@@ -1,4 +1,4 @@
-@use 'degiskenler' as *;
+@use 'variables' as *;
 
 *,
 *::before,
@@ -9,24 +9,24 @@
 body {
     margin: 0;
     line-height: 1.5;
-    background-color: $arka-plan-renk;
-    color: $yazi-renk;
+    background-color: $bg-color;
+    color: $text-color;
     font-family: 'Inter', sans-serif;
 }
 
 .container {
-    max-width: $container-genislik;
+    max-width: $container-width;
     margin: 0 auto;
-    padding-right: $bosluk-m;
-    padding-left: $bosluk-m;
+    padding-right: $space-m;
+    padding-left: $space-m;
 }
 
-.ana {
+.main {
     display: flex;
     align-items: flex-start;
-    gap: $bosluk-l;
-    padding-top: $bosluk-xl;
-    padding-bottom: $bosluk-xl;
+    gap: $space-l;
+    padding-top: $space-xl;
+    padding-bottom: $space-xl;
 
     @media (max-width:768px){
         flex-direction: column;
@@ -37,14 +37,14 @@ body {
 .sidebar {
     display: flex;
     flex-direction: column;
-    gap: $bosluk-xs;
-    padding: $bosluk-m;
-    background-color: $beyaz;
+    gap: $space-xs;
+    padding: $space-m;
+    background-color: $white;
     border-radius: $radius-m;
     width: 240px;
     flex-shrink: 0;
 
-    &__baslik{
+    &__title{
         font-size: 16px;
         font-weight: 700;
         margin: 0;
@@ -55,61 +55,61 @@ body {
     }
 }
 
-.icerik {
+.content {
     display: flex;
     flex: 1;
     flex-direction: column;
-    gap: $bosluk-l;
+    gap: $space-l;
 
 }
 
-.ust {
-    background-color: $ana-renk;
-    padding-top: $bosluk-m;
-    padding-bottom: $bosluk-m;
+.header {
+    background-color: $primary-color;
+    padding-top: $space-m;
+    padding-bottom: $space-m;
 
     .container {
         display: flex;
-        gap: $bosluk-l;
+        gap: $space-l;
         align-items: center;
 
         @media (max-width:768px){
             flex-wrap: wrap;
-            gap: $bosluk-m;
+            gap: $space-m;
         }
     }
 
-    .arama {
+    .search {
         flex: 1;
         display: flex;
-        gap: $bosluk-s;
+        gap: $space-s;
 
-        &__kutu {
+        &__input {
             border: none;
             flex: 1;
             font-size: 15px;
             font-weight: 400;
             height: 44px;
-            padding-left: $bosluk-m;
-            padding-right: $bosluk-m;
+            padding-left: $space-m;
+            padding-right: $space-m;
             border-radius: $radius-s;
-            background-color: $beyaz;
+            background-color: $white;
             font-family: inherit;
 
             &::placeholder {
-                color: $yazi-renk-soluk;
+                color: $text-muted;
             }
 
         }
 
-        &__buton {
+        &__button {
             border: none;
             cursor: pointer;
             height: 44px;
-            padding-right: $bosluk-l;
-            padding-left: $bosluk-l;
-            background-color: $yazi-renk;
-            color: $beyaz;
+            padding-right: $space-l;
+            padding-left: $space-l;
+            background-color: $text-color;
+            color: $white;
             border-radius: $radius-s;
             font-size: 15px;
             font-weight: 600;
@@ -122,28 +122,28 @@ body {
         }
     }
 
-    &__giris {
+    &__login {
         display: flex;
         align-items: center;
         text-decoration: none;
-        background-color: $beyaz;
+        background-color: $white;
         height: 44px;
-        padding-right: $bosluk-m;
-        padding-left: $bosluk-m;
+        padding-right: $space-m;
+        padding-left: $space-m;
         border-radius: $radius-s;
         font-size: 15px;
         font-weight: 600;
-        color: $ana-renk;
+        color: $primary-color;
     }
 
 
 
-    &__adres p {
+    &__address p {
         margin: 0;
     }
 
     &__logo {
-        color: $beyaz;
+        color: $white;
         text-decoration: none;
         font-size: 24px;
         font-weight: 700;
@@ -153,27 +153,27 @@ body {
         }
     }
 
-    &__adres-etiket {
+    &__address-label {
         font-size: 12px;
         font-weight: 400;
-        color: $beyaz;
+        color: $white;
         opacity: 0.8;
     }
 
-    &__adres-yer {
+    &__address-value {
         font-size: 14px;
-        color: $beyaz;
+        color: $white;
         font-weight: 600;
     }
 
-    &__adres{
+    &__address{
         @media(max-width:768px){
             margin-right: auto;
         }
     }
 }
 
-.gizli {
+.visually-hidden {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -182,7 +182,7 @@ body {
     white-space: nowrap;
 }
 
-.kategori{
+.category{
     list-style:none;
     padding: 0;
     margin: 0;
@@ -191,136 +191,136 @@ body {
         display: block;
         padding-top: 10px;
         padding-bottom: 10px;
-        padding-right: $bosluk-m;
-        padding-left: $bosluk-m;
-        color: $yazi-renk;
+        padding-right: $space-m;
+        padding-left: $space-m;
+        color: $text-color;
         border-radius: $radius-s;
         font-size: 15px;
         transition: background-color 0.2s;
         &:hover{
-            background-color: $acik-yesil-renk;
+            background-color: $primary-light;
         }
 
-        &--secili{
-            background-color: $acik-yesil-renk;
-            color: $ana-renk;
+        &--active{
+            background-color: $primary-light;
+            color: $primary-color;
             font-weight: 600;
         }
         white-space: nowrap;
     }
     @media (max-width:768px){
         display: flex;
-        gap: $bosluk-s;
+        gap: $space-s;
         overflow-x: auto;
         
     }
 }
 
-.kampanya{
+.campaign{
     display: flex;
     flex-direction: column;
-    padding: $bosluk-xl;
-    background-color: $ana-renk;
+    padding: $space-xl;
+    background-color: $primary-color;
     border-radius: $radius-m;
-    gap: $bosluk-s;
+    gap: $space-s;
 
-    &__baslik{
+    &__title{
         margin: 0;
-        color: $beyaz;
+        color: $white;
         font-size: 28px;
         font-weight: 700;
     }
 
-    &__metin{
+    &__text{
         margin: 0;
-        color: $beyaz;
+        color: $white;
         font-size: 16px;
         font-weight: 400;
     }
 }
 
-.urunler{
-    &__baslik{
+.products{
+    &__title{
         margin: 0;
         font-size: 22px;
         font-weight: 700;
     }
-    &__izgara{
+    &__grid{
         display: grid;
         grid-template-columns: repeat(4,1fr);
-        gap: $bosluk-m;
+        gap: $space-m;
 
         @media (max-width: 768px){
             grid-template-columns: repeat(2,1fr);
         }
     }
 }
-.urun-karti{
+.product-card{
     display: flex;
     flex-direction: column;
-    gap: $bosluk-s;
-    padding: $bosluk-m;
-    background-color: $beyaz;
+    gap: $space-s;
+    padding: $space-m;
+    background-color: $white;
     border-radius: $radius-m;
-    border: 1px solid $kenarlik-renk;
+    border: 1px solid $border-color;
     
-    &__gorsel{
+    &__image{
         display: flex;
         align-items: center;
-        background-color: $acik-yesil-renk;
+        background-color: $primary-light;
         border-radius: $radius-s;
         height: 140px;
         justify-content: center;
         font-size: 12px;
         font-weight: 500;
-        color: $yazi-renk-soluk;
+        color: $text-muted;
     }
 
-    &__ad{
+    &__name{
         font-size: 16px;
         font-weight: 600;
-        color: $yazi-renk;
+        color: $text-color;
         margin: 0;
     }
-    &__birim{
+    &__unit{
         font-size: 13px;
         margin: 0;
-        color: $yazi-renk-soluk;
+        color: $text-muted;
     }
-    &__alt{
+    &__footer{
         display: flex;
         align-items: center;
         justify-content: space-between;
     }
-    &__fiyat{
+    &__price{
         font-size: 18px;
         font-weight: 700;
-        color: $ana-renk;
+        color: $primary-color;
     }
-    &__buton{
+    &__button{
         border: none;
         cursor: pointer;
         font-family: inherit;
-        padding-right: $bosluk-m;
-        padding-left: $bosluk-m;
-        padding-top: $bosluk-s;
-        padding-bottom: $bosluk-s;
+        padding-right: $space-m;
+        padding-left: $space-m;
+        padding-top: $space-s;
+        padding-bottom: $space-s;
         border-radius: $radius-s;
-        background-color: $ana-renk;
+        background-color: $primary-color;
 
         font-size: 14px;
         font-weight: 600;
-        color: $beyaz;
+        color: $white;
 
 
         
     }
 }
-.alt{
-    padding-top: $bosluk-l;
-    padding-bottom: $bosluk-l;
-    background-color: $yazi-renk;
-    color: $beyaz;
+.footer{
+    padding-top: $space-l;
+    padding-bottom: $space-l;
+    background-color: $text-color;
+    color: $white;
     
     .container{
         display: flex;
@@ -328,12 +328,12 @@ body {
         align-items: center;
     }
 
-    &__telif{
+    &__copyright{
         font-size: 14px;
         margin: 0;
     }
 
-    &__semtler{
+    &__districts{
         font-size: 14px;
         margin: 0;
         opacity: 0.8;
