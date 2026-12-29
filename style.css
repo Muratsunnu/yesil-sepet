@@ -13,18 +13,18 @@ body {
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 75rem;
   margin: 0 auto;
-  padding-right: 16px;
-  padding-left: 16px;
+  padding-right: 1rem;
+  padding-left: 1rem;
 }
 
 .main {
   display: flex;
   align-items: flex-start;
-  gap: 24px;
-  padding-top: 32px;
-  padding-bottom: 32px;
+  gap: 1.5rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 @media (max-width: 768px) {
   .main {
@@ -36,15 +36,15 @@ body {
 .sidebar {
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: 16px;
+  gap: 0.25rem;
+  padding: 1rem;
   background-color: #FFFFFF;
-  border-radius: 12px;
-  width: 240px;
+  border-radius: 0.75rem;
+  width: 15rem;
   flex-shrink: 0;
 }
 .sidebar__title {
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
   margin: 0;
 }
@@ -58,39 +58,39 @@ body {
   display: flex;
   flex: 1;
   flex-direction: column;
-  gap: 24px;
+  gap: 1.5rem;
 }
 
 .header {
   background-color: #00804D;
-  padding-top: 16px;
-  padding-bottom: 16px;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
 }
 .header .container {
   display: flex;
-  gap: 24px;
+  gap: 1.5rem;
   align-items: center;
 }
 @media (max-width: 768px) {
   .header .container {
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 1rem;
   }
 }
 .header .search {
   flex: 1;
   display: flex;
-  gap: 8px;
+  gap: 0.5rem;
 }
 .header .search__input {
   border: none;
   flex: 1;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 400;
-  height: 44px;
-  padding-left: 16px;
-  padding-right: 16px;
-  border-radius: 8px;
+  height: 2.75rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  border-radius: 0.5rem;
   background-color: #FFFFFF;
   font-family: inherit;
 }
@@ -100,13 +100,13 @@ body {
 .header .search__button {
   border: none;
   cursor: pointer;
-  height: 44px;
-  padding-right: 24px;
-  padding-left: 24px;
+  height: 2.75rem;
+  padding-right: 1.5rem;
+  padding-left: 1.5rem;
   background-color: #031B0A;
   color: #FFFFFF;
-  border-radius: 8px;
-  font-size: 15px;
+  border-radius: 0.5rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   font-family: inherit;
 }
@@ -121,11 +121,11 @@ body {
   align-items: center;
   text-decoration: none;
   background-color: #FFFFFF;
-  height: 44px;
-  padding-right: 16px;
-  padding-left: 16px;
-  border-radius: 8px;
-  font-size: 15px;
+  height: 2.75rem;
+  padding-right: 1rem;
+  padding-left: 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: #00804D;
 }
@@ -135,22 +135,22 @@ body {
 .header__logo {
   color: #FFFFFF;
   text-decoration: none;
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 700;
 }
 @media (max-width: 768px) {
   .header__logo {
-    font-size: 20px;
+    font-size: 1.25rem;
   }
 }
 .header__address-label {
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 400;
   color: #FFFFFF;
   opacity: 0.8;
 }
 .header__address-value {
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #FFFFFF;
   font-weight: 600;
 }
@@ -177,13 +177,13 @@ body {
 .category__link {
   text-decoration: none;
   display: block;
-  padding-top: 10px;
-  padding-bottom: 10px;
-  padding-right: 16px;
-  padding-left: 16px;
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+  padding-right: 1rem;
+  padding-left: 1rem;
   color: #031B0A;
-  border-radius: 8px;
-  font-size: 15px;
+  border-radius: 0.5rem;
+  font-size: 0.9375rem;
   transition: background-color 0.2s;
 }
 .category__link:hover {
@@ -200,7 +200,7 @@ body {
 @media (max-width: 768px) {
   .category {
     display: flex;
-    gap: 8px;
+    gap: 0.5rem;
     overflow-x: auto;
   }
 }
@@ -208,33 +208,33 @@ body {
 .campaign {
   display: flex;
   flex-direction: column;
-  padding: 32px;
+  padding: 2rem;
   background-color: #00804D;
-  border-radius: 12px;
-  gap: 8px;
+  border-radius: 0.75rem;
+  gap: 0.5rem;
 }
 .campaign__title {
   margin: 0;
   color: #FFFFFF;
-  font-size: 28px;
+  font-size: 1.75rem;
   font-weight: 700;
 }
 .campaign__text {
   margin: 0;
   color: #FFFFFF;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 400;
 }
 
 .products__title {
   margin: 0;
-  font-size: 22px;
+  font-size: 1.375rem;
   font-weight: 700;
 }
 .products__grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
+  gap: 1rem;
 }
 @media (max-width: 768px) {
   .products__grid {
@@ -245,31 +245,31 @@ body {
 .product-card {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 16px;
+  gap: 0.5rem;
+  padding: 1rem;
   background-color: #FFFFFF;
-  border-radius: 12px;
+  border-radius: 0.75rem;
   border: 1px solid #DCE6E0;
 }
 .product-card__image {
   display: flex;
   align-items: center;
   background-color: #E1F0E8;
-  border-radius: 8px;
-  height: 140px;
+  border-radius: 0.5rem;
+  height: 8.75rem;
   justify-content: center;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 500;
   color: #5C6B62;
 }
 .product-card__name {
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 600;
   color: #031B0A;
   margin: 0;
 }
 .product-card__unit {
-  font-size: 13px;
+  font-size: 0.8125rem;
   margin: 0;
   color: #5C6B62;
 }
@@ -279,7 +279,7 @@ body {
   justify-content: space-between;
 }
 .product-card__price {
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 700;
   color: #00804D;
 }
@@ -287,20 +287,20 @@ body {
   border: none;
   cursor: pointer;
   font-family: inherit;
-  padding-right: 16px;
-  padding-left: 16px;
-  padding-top: 8px;
-  padding-bottom: 8px;
-  border-radius: 8px;
+  padding-right: 1rem;
+  padding-left: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-radius: 0.5rem;
   background-color: #00804D;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #FFFFFF;
 }
 
 .footer {
-  padding-top: 24px;
-  padding-bottom: 24px;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
   background-color: #031B0A;
   color: #FFFFFF;
 }
@@ -310,11 +310,11 @@ body {
   align-items: center;
 }
 .footer__copyright {
-  font-size: 14px;
+  font-size: 0.875rem;
   margin: 0;
 }
 .footer__districts {
-  font-size: 14px;
+  font-size: 0.875rem;
   margin: 0;
   opacity: 0.8;
 }

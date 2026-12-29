@@ -1,4 +1,5 @@
 @use 'variables' as *;
+@use 'functions' as *;
 
 *,
 *::before,
@@ -41,11 +42,11 @@ body {
     padding: $space-m;
     background-color: $white;
     border-radius: $radius-m;
-    width: 240px;
+    width: rem(240px);
     flex-shrink: 0;
 
     &__title{
-        font-size: 16px;
+        font-size: rem(16px);
         font-weight: 700;
         margin: 0;
     }
@@ -87,9 +88,9 @@ body {
         &__input {
             border: none;
             flex: 1;
-            font-size: 15px;
+            font-size: rem(15px);
             font-weight: 400;
-            height: 44px;
+            height: rem(44px);
             padding-left: $space-m;
             padding-right: $space-m;
             border-radius: $radius-s;
@@ -105,13 +106,13 @@ body {
         &__button {
             border: none;
             cursor: pointer;
-            height: 44px;
+            height: rem(44px);
             padding-right: $space-l;
             padding-left: $space-l;
             background-color: $text-color;
             color: $white;
             border-radius: $radius-s;
-            font-size: 15px;
+            font-size: rem(15px);
             font-weight: 600;
             font-family: inherit;
         }
@@ -127,11 +128,11 @@ body {
         align-items: center;
         text-decoration: none;
         background-color: $white;
-        height: 44px;
+        height: rem(44px);
         padding-right: $space-m;
         padding-left: $space-m;
         border-radius: $radius-s;
-        font-size: 15px;
+        font-size: rem(15px);
         font-weight: 600;
         color: $primary-color;
     }
@@ -145,23 +146,23 @@ body {
     &__logo {
         color: $white;
         text-decoration: none;
-        font-size: 24px;
+        font-size: rem(24px);
         font-weight: 700;
         
         @media (max-width:768px){
-            font-size: 20px;
+            font-size: rem(20px);
         }
     }
 
     &__address-label {
-        font-size: 12px;
+        font-size: rem(12px);
         font-weight: 400;
         color: $white;
         opacity: 0.8;
     }
 
     &__address-value {
-        font-size: 14px;
+        font-size: rem(14px);
         color: $white;
         font-weight: 600;
     }
@@ -189,13 +190,13 @@ body {
     &__link{
         text-decoration: none;
         display: block;
-        padding-top: 10px;
-        padding-bottom: 10px;
+        padding-top: rem(10px);
+        padding-bottom: rem(10px);
         padding-right: $space-m;
         padding-left: $space-m;
         color: $text-color;
         border-radius: $radius-s;
-        font-size: 15px;
+        font-size: rem(15px);
         transition: background-color 0.2s;
         &:hover{
             background-color: $primary-light;
@@ -227,14 +228,14 @@ body {
     &__title{
         margin: 0;
         color: $white;
-        font-size: 28px;
+        font-size: rem(28px);
         font-weight: 700;
     }
 
     &__text{
         margin: 0;
         color: $white;
-        font-size: 16px;
+        font-size: rem(16px);
         font-weight: 400;
     }
 }
@@ -242,7 +243,7 @@ body {
 .products{
     &__title{
         margin: 0;
-        font-size: 22px;
+        font-size: rem(22px);
         font-weight: 700;
     }
     &__grid{
@@ -269,21 +270,21 @@ body {
         align-items: center;
         background-color: $primary-light;
         border-radius: $radius-s;
-        height: 140px;
+        height: rem(140px);
         justify-content: center;
-        font-size: 12px;
+        font-size: rem(12px);
         font-weight: 500;
         color: $text-muted;
     }
 
     &__name{
-        font-size: 16px;
+        font-size: rem(16px);
         font-weight: 600;
         color: $text-color;
         margin: 0;
     }
     &__unit{
-        font-size: 13px;
+        font-size: rem(13px);
         margin: 0;
         color: $text-muted;
     }
@@ -293,7 +294,7 @@ body {
         justify-content: space-between;
     }
     &__price{
-        font-size: 18px;
+        font-size: rem(18px);
         font-weight: 700;
         color: $primary-color;
     }
@@ -308,7 +309,7 @@ body {
         border-radius: $radius-s;
         background-color: $primary-color;
 
-        font-size: 14px;
+        font-size: rem(14px);
         font-weight: 600;
         color: $white;
 
@@ -329,12 +330,12 @@ body {
     }
 
     &__copyright{
-        font-size: 14px;
+        font-size: rem(14px);
         margin: 0;
     }
 
     &__districts{
-        font-size: 14px;
+        font-size: rem(14px);
         margin: 0;
         opacity: 0.8;
     } 

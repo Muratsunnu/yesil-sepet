@@ -1,19 +1,21 @@
-$primary-color:#00804D;
+@use 'functions' as *;
+
+$primary-color: #00804D;
 $primary-dark: #006B40;
-$text-color:#031B0A;
-$text-muted:#5C6B62;
-$white:#FFFFFF;
-$bg-color:#F2F8F5;
-$primary-light:#E1F0E8;
-$border-color:#DCE6E0;
+$text-color: #031B0A;
+$text-muted: #5C6B62;
+$white: #FFFFFF;
+$bg-color: #F2F8F5;
+$primary-light: #E1F0E8;
+$border-color: #DCE6E0;
 
-$space-xs:4px;
-$space-s:8px;
-$space-m:16px;
-$space-l:24px;
-$space-xl:32px;
+$space-xs: rem(4px);
+$space-s: rem(8px);
+$space-m: rem(16px);
+$space-l: rem(24px);
+$space-xl: rem(32px);
 
-$radius-s:8px;
-$radius-m:12px;
+$radius-s: rem(8px);
+$radius-m: rem(12px);
 
-$container-width : 1200px;
+$container-width: rem(1200px);
