@@ -1,0 +1,14 @@
+index.html
+  h_c5b9928cf00108 90,99,108,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3bccb41d420c4614ac5b892231bd2b0feafff792",
+  "prompts": {},
+  "humans": {
+    "h_c5b9928cf00108": {
+      "author": "murat sunnu <muratsunnu.dev@gmail.com>"
+    }
+  }
+}
