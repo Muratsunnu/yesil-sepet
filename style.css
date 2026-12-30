@@ -319,4 +319,10 @@ body {
   opacity: 0.8;
 }
 
+.campaign-carousel__image {
+  height: 20rem;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
 /*# sourceMappingURL=style.css.map */

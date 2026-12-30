@@ -5,12 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yeşil Sepet</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
+<script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 
 <body>
     <header class="header">
-        <div class="container">
+        <nav class="container">
             <a href="#" class="header__logo">Yeşil Sepet</a>
             <div class="header__address">
                 <p class="header__address-label">Teslimat Adresi</p>
@@ -22,7 +24,7 @@
                 <button type="submit" class="search__button">Ara</button>
             </form>
             <a href="#" class="header__login">Giriş Yap</a>
-        </div>
+        </nav>
 
     </header>
     <main class="container main">
@@ -42,14 +44,36 @@
             </ul>
         </aside>
         <section class="content">
-            <div class="campaign">
-                <h2 class="campaign__title">İlk siparişinde teslimat ücretsiz</h2>
-                <p class="campaign__text">Konya'nın her semtine 20 dakikada kapında</p>
+            <div id="campaignCarousel" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/campaign-delivery.jpeg" alt="carousel1"
+                            class="d-block w-100 campaign-carousel__image">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/campaign-vegetables.jpeg" alt="carousel2"
+                            class="d-block w-100 campaign-carousel__image">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/campaign-night.jpeg" alt="carousel3"
+                            class="d-block w-100 campaign-carousel__image">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#campaignCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#campaignCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
             </div>
             <h2 class="products__title">Popüler Ürünler</h2>
             <div class="products__grid">
                 <section class="product-card">
-                    <div class="product-card__image">Ürün Görseli</div>
+                    <img src="images/tomato.jpeg" alt="Domates" class="product-card__image">
                     <h3 class="product-card__name">Domates</h3>
                     <p class="product-card__unit">1 kg</p>
                     <div class="product-card__footer">
@@ -58,7 +82,7 @@
                     </div>
                 </section>
                 <section class="product-card">
-                    <div class="product-card__image">Ürün Görseli</div>
+                    <img src="images/cucumber.jpeg" alt="Salatalık" class="product-card__image">
                     <h3 class="product-card__name">Salatalık</h3>
                     <p class="product-card__unit">1 kg</p>
                     <div class="product-card__footer">
@@ -67,7 +91,7 @@
                     </div>
                 </section>
                 <section class="product-card">
-                    <div class="product-card__image">Ürün Görseli</div>
+                    <img src="images/banana.jpeg" alt="Muz" class="product-card__image">
                     <h3 class="product-card__name">Muz</h3>
                     <p class="product-card__unit">1 kg</p>
                     <div class="product-card__footer">
@@ -76,7 +100,7 @@
                     </div>
                 </section>
                 <section class="product-card">
-                    <div class="product-card__image">Ürün Görseli</div>
+                    <img src="images/apple.jpeg" alt="Elma" class="product-card__image">
                     <h3 class="product-card__name">Elma</h3>
                     <p class="product-card__unit">1 kg</p>
                     <div class="product-card__footer">
@@ -85,7 +109,7 @@
                     </div>
                 </section>
                 <section class="product-card">
-                    <div class="product-card__image">Ürün Görseli</div>
+                    <img src="images/milk.jpeg" alt="Süt" class="product-card__image">
                     <h3 class="product-card__name">Süt</h3>
                     <p class="product-card__unit">1l</p>
                     <div class="product-card__footer">
@@ -94,7 +118,7 @@
                     </div>
                 </section>
                 <section class="product-card">
-                    <div class="product-card__image">Ürün Görseli</div>
+                    <img src="images/eggs.jpeg" alt="Yumurta" class="product-card__image">
                     <h3 class="product-card__name">Yumurta</h3>
                     <p class="product-card__unit">30lu</p>
                     <div class="product-card__footer">
@@ -103,7 +127,7 @@
                     </div>
                 </section>
                 <section class="product-card">
-                    <div class="product-card__image">Ürün Görseli</div>
+                    <img src="images/bread.jpeg" alt="Ekmek" class="product-card__image">
                     <h3 class="product-card__name">Ekmek</h3>
                     <p class="product-card__unit">1 adet</p>
                     <div class="product-card__footer">
@@ -112,7 +136,7 @@
                     </div>
                 </section>
                 <section class="product-card">
-                    <div class="product-card__image">Ürün Görseli</div>
+                    <img src="images/white-cheese.jpeg" alt="Beyaz Peynir" class="product-card__image">
                     <h3 class="product-card__name">Beyaz Peynir</h3>
                     <p class="product-card__unit">500 g</p>
                     <div class="product-card__footer">
@@ -120,7 +144,7 @@
                         <button type="button" class="product-card__button">Ekle</button>
                     </div>
                 </section>
-                
+
             </div>
         </section>
     </main>

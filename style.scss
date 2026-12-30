@@ -340,3 +340,11 @@ body {
         opacity: 0.8;
     } 
 }
+
+.campaign-carousel{
+    &__image{
+        height: rem(320px);
+        object-fit: cover;
+        border-radius: $radius-m;
+    }
+}
