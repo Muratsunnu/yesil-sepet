@@ -44,19 +44,29 @@
             </ul>
         </aside>
         <section class="content">
-            <div id="campaignCarousel" class="carousel slide">
+            <div id="campaignCarousel" class="carousel slide" data-bs-ride="carousel">
                 <div class="carousel-inner">
-                    <div class="carousel-item active">
+                    <div class="carousel-item active" data-bs-interval="3000">
                         <img src="images/campaign-delivery.jpeg" alt="carousel1"
                             class="d-block w-100 campaign-carousel__image">
+                        <div class="carousel-caption d-none d-md-block campaign-carousel__caption">
+                            <h5>İlk siparişinde teslimat ücretsiz!</h5>
+                            <p>Hemen sipariş ver kapına gelsin!</p>
+                        </div>
                     </div>
-                    <div class="carousel-item">
+                    <div class="carousel-item" data-bs-interval="3000">
                         <img src="images/campaign-vegetables.jpeg" alt="carousel2"
                             class="d-block w-100 campaign-carousel__image">
+                        <div class="carousel-caption d-none d-md-block campaign-carousel__caption">
+                            <h5>Tüm ürünler en taze haliyle kapında!</h5>
+                        </div>
                     </div>
-                    <div class="carousel-item">
+                    <div class="carousel-item" data-bs-interval="3000">
                         <img src="images/campaign-night.jpeg" alt="carousel3"
                             class="d-block w-100 campaign-carousel__image">
+                        <div class="carousel-caption d-none d-md-block campaign-carousel__caption">
+                            <h5>Gecede çağırsan gelir!</h5>
+                        </div>
                     </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#campaignCarousel"

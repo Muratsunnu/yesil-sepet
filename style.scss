@@ -347,4 +347,12 @@ body {
         object-fit: cover;
         border-radius: $radius-m;
     }
+    &__caption{
+        left: rem(48px);
+        right: auto;
+        top: 50%;
+        bottom: auto;
+        transform: translateY(-50%);
+        text-align: left;
+    }
 }
